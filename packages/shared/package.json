@@ -107,7 +107,7 @@
     "lodash": "^4.17.23",
     "lossless-json": "^4.1.1",
     "next-auth": "^4.24.13",
-    "nodemailer": "^7.0.11",
+    "nodemailer": "^9.0.1",
     "safe-regex2": "^5.0.0",
     "undici": "^7.18.0",
     "uuid": "^9.0.1",
